@@ -1,0 +1,1 @@
+![](https://github.com/LurLab-UCI/SoundBoard/blob/main/Audio_Board_Operation.jpg)
