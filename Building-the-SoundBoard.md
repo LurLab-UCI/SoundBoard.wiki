@@ -1,12 +1,12 @@
 **Lur Lab SoundBoard**
 
 To build the hardware, you will need:
-- 1 Arduino Due
-- 1 audio amplifier (MAX9744) - https://www.adafruit.com/product/1752
-- 1 LCD shield - https://www.adafruit.com/product/772
-- 1 level converter (BOB 12009) - https://www.sparkfun.com/products/12009
-- 1 12V power supply
-- any two speakers
+- 1x Arduino Due
+- 1x audio amplifier (MAX9744) - https://www.adafruit.com/product/1752
+- 1x LCD shield - https://www.adafruit.com/product/772
+- 1x level converter (BOB 12009) - https://www.sparkfun.com/products/12009
+- 1x 12V power supply
+- any speaker (these work well for high frequencies: https://www.sparkfun.com/products/9151)
 - some 20G wires
 
 To build the hardware follow the wiring diagram:
